@@ -1,0 +1,89 @@
+.nav{
+    border-bottom: 2px solid #ddd;
+    background-color: white;
+    height: 60px;
+    
+
+}
+
+.nav .lien{
+    margin-left: 600px;
+    margin-top: -39px;
+}
+
+.lien .l1{
+    padding: 10px;
+    margin-left: 30px;
+    text-decoration: none;
+    color: black;
+}
+
+.nav p{
+    margin-left: 12px;
+    font-size: 21px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+.langage{
+    background-color: rgb(183, 179, 230);
+    height: 200px;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.framework{
+    background-color: rgb(172, 199, 232);
+    height: 200px;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.basedonné{
+    background-color: rgb(210, 235, 160);
+    height: 200px;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.cms{
+    background-color: rgb(242, 242, 149);
+    height: 200px;
+    width: 300px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.technologie {
+    background-color: rgb(244, 198, 206);
+    height: 200px;
+    width: 300px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.competences{
+    background-color: rgb(207, 172, 214);
+    height: 200px;
+    width: 300px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+i{
+    margin-top: 9px;
+}
+h4{
+    margin-top: -19px;
+    margin-left: 23px;
+}
+
+.mage{
+    width: 40px;
+}
+
